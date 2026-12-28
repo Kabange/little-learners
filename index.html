@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Little Learners">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+  <meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com;
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src https://fonts.gstatic.com;
+  img-src 'self' data:;
+  connect-src 'self' https://share.gemini.google;
+">
+  <meta name="author" content='"Little Learners" Powered by Google Antigravity'>
+  <title>Little Learners Academy — Powered by Google Antigravity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app"></div>
+  <script src="math.js"></script>
+  <script src="math-bank.js"></script>
+  <script src="data.js"></script>
+  <script src="reading.js"></script>
+  <script src="concepts.js"></script>
+  <script src="grades3to6.js"></script>
+  <script src="science-disciplines.js"></script>
+  <script src="age12-algebra.js"></script>
+  <script src="parent-portal.js"></script>
+  <script src="geography.js"></script>
+  <script src="geo-visuals.js"></script>
+  <script src="history.js"></script>
+  <script src="languages-studio.js"></script>
+  <script src="curriculum-1200.js"></script>
+  <script src="payments.js"></script>
+  <script src="licensing.js"></script>
+  <script src="voice-studio.js"></script>
+  <script src="guides-catalog.js"></script>
+  <script src="flip-cards.js"></script>
+  <script src="i18n.js"></script>
+  <script src="avatar.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>
